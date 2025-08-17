@@ -1,0 +1,1 @@
+This robot will request you to input a city name, then provide the temperature in Fahrenheit, the current weather condition, and a clothes suggestion tailored to the weather in that city Using UIPath.
